@@ -10,11 +10,11 @@ const EventItem = props => {
 
   return (
     <li className="event-item-container" onClick={onClickEvent}>
-      <button className="event-img-btn">
+      <button type="button" className="event-img-btn">
         <img
           src={imageUrl}
           alt="event"
-          className={isActive ? 'active-img' : 'img'}
+          className={isActive ? 'active-img img' : 'img'}
         />
       </button>
       <p className="event-heading">{name}</p>

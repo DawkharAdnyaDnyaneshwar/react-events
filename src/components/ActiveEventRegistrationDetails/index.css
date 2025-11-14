@@ -14,12 +14,12 @@
   width: 90%;
 }
 
-.yet-to-register-image {
+.yet-to-register-img {
   width: 90%;
   max-width: 461px;
 }
 
-.register-description {
+.yet-to-registered-info {
   text-align: center;
   color: #64748b;
   font-family: 'Roboto';
@@ -29,7 +29,7 @@
   margin-top: 48px;
 }
 
-.register-here-button {
+.register-btn {
   text-align: center;
   color: #ffffff;
   font-family: 'Roboto';
@@ -52,7 +52,7 @@
   max-width: 100px;
 }
 
-.registered-heading {
+.registered-info {
   text-align: center;
   color: #323f4b;
   font-family: 'Roboto';
@@ -63,12 +63,12 @@
   margin-top: 40px;
 }
 
-.registrations-closed-image {
+.registration-closed-img {
   width: 80%;
   max-width: 393px;
 }
 
-.registrations-closed-heading {
+.registration-closed-heading {
   text-align: center;
   color: #323f4b;
   font-family: 'Roboto';
@@ -79,7 +79,7 @@
   margin-top: 32px;
 }
 
-.registrations-closed-description {
+.registration-closed-info {
   text-align: center;
   color: #475569;
   font-family: 'Roboto';
@@ -90,7 +90,7 @@
   margin-top: 16px;
 }
 
-.no-active-event-description {
+.initial-info {
   text-align: center;
   align-self: flex-start;
   color: #64748b;
